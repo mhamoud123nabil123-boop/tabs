@@ -1,0 +1,29 @@
+.tabs {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.tabs li {
+  padding: 10px;
+  font-size: 20px;
+  background-color: #f2f2f2;
+  border-right: 3px solid white;
+  cursor: pointer;
+  transition-duration: 0.3s;
+}
+
+.tabs li.active,
+.tabs li:hover {
+  background-color: #ddd;
+}
+
+.content div {
+  background-color: #ddd;
+  padding: 10px;
+  font-size: 30px;
+}
+
+.content :not(:first-child) {
+  display: none;
+}
